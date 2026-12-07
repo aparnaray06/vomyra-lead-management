@@ -1,16 +1,51 @@
-# React + Vite
+# Vomyra Lead Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React-based Lead Management Dashboard built as part of the Vomyra internship assignment.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display lead information.
+- Show lead source.
+- Display approval status.
+- Track last outcome and next action.
+- Opt-out functionality to block further contact.
+- Dashboard statistics for total, active, and opted-out leads.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- CSS
+- JSON
+- Vite
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository.
+
+2. Install dependencies:
+
+   npm install
+
+3. Start the development server:
+
+   npm run dev
+
+4. Open the localhost URL shown in the terminal.
+
+## Sample Data
+
+All lead information is synthetic and created for demonstration purposes.
+
+## Testing
+
+I personally verified:
+- Lead information display.
+- Dashboard statistics.
+- Opt-out functionality.
+- Contact blocking for opted-out leads.
+
+## AI Usage
+
+ChatGPT was used for guidance and code assistance.
+I personally reviewed and tested the application.
